@@ -1,0 +1,38 @@
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+venv/
+ENV/
+env/
+
+# Data and processed files
+data/
+processed_data/
+enhanced_data/
+
+# Models and outputs
+model/
+*.h5
+*.ckpt
+*.pb
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and runtime
+*.log
+run.txt
+
+# Images and large binaries
+*.png
+*.jpg
+*.jpeg
+*.gif
+BOLT-File Structure.JPG
